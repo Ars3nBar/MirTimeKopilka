@@ -1,0 +1,30 @@
+settings:
+  min-deposit: 1000.0
+  max-deposit: 10000000.0
+  quick-amount-1: 1000.0
+  quick-amount-2: 10000.0
+  quick-amount-3: 100000.0
+  interest-rate-percent: 1.5
+  interest-interval-seconds: 3600
+  early-withdraw-lock-seconds: 10800
+  early-withdraw-fee-percent: 5.0
+  anti-afk-seconds: 300
+
+messages:
+  prefix: "&#00E5E8&lКОПИЛКА &8» &f"
+  no-permission: "&cУ вас нет прав на эту команду!"
+  not-enough-money: "&cНедостаточно монет на балансе! Нужно: &#00E5E8{amount}$"
+  min-deposit: "&cМинимальная сумма пополнения копилки: &#00E5E8{amount}$"
+  max-deposit-reached: "&cДостигнут лимит вклада в копилке (&#00E5E8{max}$&c)!"
+  empty-kopilka: "&cВ вашей копилке сейчас пусто!"
+  deposit-success: "&aВы положили в копилку &#00E5E8{amount}$&a. Всего в копилке: &#00E5E8{balance}$"
+  withdraw-success: "&aВы сняли &#00E5E8{amount}$ &7(комиссия: &c{fee}$&7)."
+  interest-paid: "&bНачислен процент по вкладу в копилке: &a+{amount}$ &7({rate}% за онлайн)!"
+  enter-custom-amount: "&eВведите сумму пополнения в чат (или напишите &cотмена &eдля выхода):"
+  canceled: "&7Ввод суммы отменён."
+  invalid-amount: "&cВведите корректное положительное число!"
+  reloaded: "&aКонфиг MirTimeKopilka успешно перезагружен!"
+  reset-all: "&aВсе копилки игроков успешно обнулены (вайп)!"
+  reset-player: "&aКопилка игрока &#00E5E8{player}&a успешно обнулена."
+  set-player: "&aБаланс копилки игрока &#00E5E8{player}&a установлен на &#00E5E8{amount}$&a."
+  player-not-found: "&cИгрок с таким ником не найден в базе копилок!"
