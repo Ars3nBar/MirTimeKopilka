@@ -1,0 +1,21 @@
+name: MirTimeKopilka
+version: 1.0.0
+main: ru.mirtime.kopilka.MirTimeKopilkaPlugin
+api-version: '1.21'
+depend: [ Vault ]
+authors: [ N-Core production ]
+description: Система вкладов и копилки для Mir-Time
+
+commands:
+  kopilka:
+    description: Открыть копилку
+    aliases: [ kop ]
+    usage: /<kopilka|kop>
+
+permissions:
+  mirtimekopilka.use:
+    description: Доступ к копилке
+    default: true
+  mirtimekopilka.admin:
+    description: Админ-команды копилки
+    default: op
